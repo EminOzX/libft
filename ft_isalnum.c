@@ -6,16 +6,17 @@
 /*   By: muhamoz <muhamoz@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/09 21:26:25 by muhamoz           #+#    #+#             */
-/*   Updated: 2026/01/09 21:35:09 by muhamoz          ###   ########.fr       */
+/*   Updated: 2026/02/17 22:41:34 by muhamoz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isalnum  (int c)
+int	ft_isalnum(int c)
 {
-    if (('a' <= c && c <= 'z')||('A' <= c && c <= 'Z') || ('0' <= c || c <= '9'))
-    {
-        return (1);
-    }
-    else
-        return (0);
+	if (('a' <= c && c <= 'z') || ('A' <= c && c <= 'Z') || ('0' <= c
+			&& c <= '9'))
+	{
+		return (1);
+	}
+	else
+		return (0);
 }

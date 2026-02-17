@@ -6,15 +6,15 @@
 /*   By: muhamoz <muhamoz@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/09 21:23:30 by muhamoz           #+#    #+#             */
-/*   Updated: 2026/01/09 21:25:52 by muhamoz          ###   ########.fr       */
+/*   Updated: 2026/02/17 22:38:00 by muhamoz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	isdigit(int c)
+int	ft_isdigit(int c)
 {
-	if ('0' >= c || c <= '9')
+	if (c >= '0' && c <= '9')
 	{
-		return (1);   
+		return (1);
 	}
 	else
 		return (0);

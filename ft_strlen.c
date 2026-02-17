@@ -6,19 +6,18 @@
 /*   By: muhamoz <muhamoz@student.42istanbul.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/09 21:44:06 by muhamoz           #+#    #+#             */
-/*   Updated: 2026/01/09 21:52:35 by muhamoz          ###   ########.fr       */
+/*   Updated: 2026/02/13 15:45:37 by muhamoz          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
-    size_t i;
-    
-    i = 0;
-    while(s[i])
-        i++;
-        
-    return (i);
+	size_t	i;
+
+	i = 0;
+	while (s[i])
+		i++;
+	return (i);
 }
